@@ -1,0 +1,39 @@
+{
+    "_doc": "Configuração por canal. Cada canal define o mix visual e personagem fixo. Copie para channels.json e edite com seus canais reais (channels.json é gitignored).",
+    "M": {
+        "name": "Demo Channel",
+        "mix": {
+            "video_percent": 70,
+            "image_percent": 30
+        },
+        "fixed_persona": false,
+        "language": "es",
+        "voice_prefix": "M-male-es",
+        "style": "Cinematic realism warm tones, neutral grade, single anchor subject per frame, no on-screen text, 16:9 composition",
+        "gerente": "gerenteDemo",
+        "media_type": "video",
+        "subtitles": true,
+        "subtitle_style": "sentence",
+        "music": null,
+        "music_volume": 0,
+        "flow_config": {
+            "mode": "video",
+            "model": "Veo 3.1 - Lite [Lower Priority]",
+            "aspect": "16:9",
+            "quantity": "1x",
+            "duration": "8s",
+            "new_project_per_ep": true
+        },
+        "notes": "Canal de demonstração genérico. Narrador fixo M-male-es-01. Substitua por configuração real do seu canal. Skill do gerente: skills/gerenteDemo.md (gere a partir de skills/gerente-template.md)."
+    },
+    "_template": {
+        "name": "Nome do Canal",
+        "mix": {
+            "video_percent": 70,
+            "image_percent": 30
+        },
+        "fixed_persona": false,
+        "persona_description": "",
+        "notes": ""
+    }
+}

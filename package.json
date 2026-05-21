@@ -1,0 +1,15 @@
+{
+  "name": "loopx-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pipeline de produção de vídeos YouTube",
+  "scripts": {
+    "veo3": "node scripts/veo3-generator.js"
+  },
+  "dependencies": {
+    "csv-parse": "^6.2.1",
+    "googleapis": "^171.4.0",
+    "hyperframes": "^0.5.7",
+    "puppeteer-core": "^24.43.0"
+  }
+}

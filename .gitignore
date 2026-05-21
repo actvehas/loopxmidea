@@ -1,0 +1,31 @@
+# Secrets / env
+.env
+.env.*
+
+# Dados reais de canais (use os .example.json como modelo)
+config/channels.json
+config/voice-refs.json
+config/voices/
+config/canal-schedule.json
+config/schedule.json
+config/fila.json
+config/kanban.json
+config/chat.json
+config/calendar.json
+config/flow-accounts*.json
+config/edit-style/
+
+# Skills de gerente reais (mantém só o template)
+skills/gerente*.md
+!skills/gerente-template.md
+
+# Dependências e artefatos de mídia
+node_modules/
+**/Cenas/
+**/*.mp4
+**/*.wav
+
+# Logs e lixo do SO
+*.log
+logs/
+.DS_Store
