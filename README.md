@@ -16,6 +16,25 @@ roteiro (LLM por canal) → TTS local + legendas → cenas (Flow/Veo ou Nano Ban
 - **Render**: Remotion roda **na sua máquina** (pasta `render/`) — sem VPS remota.
 - **Thumbnail**: `gen-thumb.sh` (+ `ai33-image.js` / `ideogram.js`).
 
+## ⚠️ Requisitos (leia antes de clonar)
+
+Isto é um **framework/esqueleto**, não um app one-click. Clonar dá o **dashboard + wizard + estrutura + render local** funcionando; pra **produzir vídeo** você liga as suas próprias contas/ferramentas:
+
+| Requisito | Pra quê | Obrigatório |
+|-----------|---------|-------------|
+| **Mac Apple Silicon (M1/M2/M3…)** | TTS local usa `Qwen3-TTS` via **mlx** (só Apple Silicon). Windows/Linux/Intel **não rodam o TTS** como está. | ✅ (pro TTS) |
+| **Claude Code** (instalado + logado) | O pipeline chama `claude -p` pra gerar roteiro, skill do canal e prompt da thumb. É o motor de conteúdo. | ✅ |
+| **Conta no Google Labs Flow** + Chrome logado | `veo3-generator.js`/`nano-submit.js` dirigem o seu Chrome (via CDP, porta 9222) pra gerar as cenas no Veo 3.1 / Nano Banana. | ✅ |
+| **Chave ai33.pro** (`AI33_API_KEY` no `.env`) | Gera a imagem da thumbnail. | ✅ (pra thumb) |
+| **ffmpeg + yt-dlp + Whisper** | Legendas, extração/clone de voz (de link do YouTube), montagem. | ✅ |
+| **Node 24 + Python 3** | Runtime. | ✅ |
+| **Obsidian vault** em `~/Documents/Obsidian Vault/Projetos/Meus Canais/` | Onde os canais e episódios vivem. O wizard cria a estrutura. | ✅ |
+
+**O que funciona de cara:** dashboard, wizard de canal novo (cria estrutura + channels.json + agendamento), render local (Remotion).
+**O que VOCÊ liga:** Claude Code, conta Flow, chave ai33, e (no Mac) o Qwen3-TTS.
+
+Nenhuma conta, chave ou canal do autor vem no repo — só exemplos. Você usa as suas.
+
 ## Estrutura de canal no Obsidian
 
 Cada canal vive em `Projetos/Meus Canais/<canal>/`:
